@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - FlightPath Mentors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation (same as other pages) -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">FlightPath Mentors</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="students.html">For Students</a></li>
+                <li><a href="mentors.html">For Mentors</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="support.html">Support Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Resources Hero -->
+    <header class="page-hero resources-hero">
+        <div class="container">
+            <h1>Aviation Resources & Information</h1>
+            <p>Everything you need to know about schools, scholarships, and requirements</p>
+        </div>
+    </header>
+
+    <!-- Quick Navigation -->
+    <section class="resource-nav">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="#partner-schools" class="resource-nav-btn">Partner Schools</a>
+                <a href="#scholarships" class="resource-nav-btn">Scholarships</a>
+                <a href="#age-requirements" class="resource-nav-btn">Age & Timeline</a>
+                <a href="#faqs" class="resource-nav-btn">FAQs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Schools Section -->
+    <section id="partner-schools" class="partner-schools-detail">
+        <div class="container">
+            <h2>United Aviate Partner Universities</h2>
+            <p class="section-intro">These schools offer direct pathways to United Airlines. Click each school for details.</p>
+            
+            <div class="school-cards">
+                <div class="school-card expandable">
+                    <div class="school-header" onclick="toggleSchool(this)">
+                        <h3>Arizona State University</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                    <div class="school-details">
+                        <ul>
+                            <li><strong>Program:</strong> B.S. in Aeronautical Management Technology</li>
+                            <li><strong>Duration:</strong> 4 years</li>
+                            <li><strong>Cost:</strong> ~$30,000/year (in-state)</li>
+                            <li><strong>Flight Training:</strong> Integrated into degree</li>
+                            <li><strong>United Pathway:</strong> Direct interview upon graduation</li>
+                        </ul>
+                        <a href="#" class="school-link">Visit ASU Aviation →</a>
+                    </div>
+                </div>
+
+                <div class="school-card expandable">
+                    <div class="school-header" onclick="toggleSchool(this)">
+                        <h3>Auburn University</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                    <div class="school-details">
+                        <ul>
+                            <li><strong>Program:</strong> B.S. in Professional Flight</li>
+                            <li><strong>Duration:</strong> 4 years</li>
+                            <li><strong>Cost:</strong> ~$35,000/year (out-of-state)</li>
+                            <li><strong>Flight Training:</strong> Part of curriculum</li>
+                            <li><strong>United Pathway:</strong> Guaranteed interview pathway</li>
+                        </ul>
+                        <a href="#" class="school-link">Visit Auburn Aviation →</a>
+                    </div>
+                </div>
+
+                <div class="school-card expandable">
+                    <div class="school-header" onclick="toggleSchool(this)">
+                        <h3>Delaware State University</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                    <div class="school-details">
+                        <ul>
+                            <li><strong>Program:</strong> B.S. in Aviation</li>
+                            <li><strong>Duration:</strong> 4 years</li>
+                            <li><strong>Cost:</strong> ~$20,000/year (out-of-state)</li>
+                            <li><strong>Note:</strong> HBCU with strong diversity focus</li>
+                            <li><strong>United Pathway:</strong> Aviate partner school</li>
+                        </ul>
+                        <a href="#" class="school-link">Visit DSU Aviation →</a>
+                    </div>
+                </div>
+
+                <div class="school-card expandable">
+                    <div class="school-header" onclick="toggleSchool(this)">
+                        <h3>Hampton University</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                    <div class="school-details">
+                        <ul>
+                            <li><strong>Program:</strong> B.S. in Aviation</li>
+                            <li><strong>Duration:</strong> 4 years</li>
+                            <li><strong>Cost:</strong> ~$28,000/year</li>
+                            <li><strong>Note:</strong> HBCU, strong mentorship culture</li>
+                            <li><strong>United Pathway:</strong> Direct partnership</li>
+                        </ul>
+                        <a href="#" class="school-link">Visit Hampton Aviation →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scholarships Section -->
+    <section id="scholarships" class="scholarship-detail">
+        <div class="container">
+            <h2>Aviation Scholarships Guide</h2>
+            <div class="timeline-warning">
+                <span class="warning-icon">⚠️</span>
+                <p><strong>Critical Timeline:</strong> Most aviation scholarships require you to be ACCEPTED to a program first. Apply to schools by November of senior year, then apply for scholarships after acceptance (typically March-April).</p>
+            </div>
+
+            <div class="scholarship-cards">
+                <div class="scholarship-detail-card">
+                    <h3>United Aviate Scholarship</h3>
+                    <div class="scholarship-info">
+                        <p><strong>Amount:</strong> Full tuition coverage (up to $80,000)</p>
+                        <p><strong>Eligibility:</strong></p>
+                        <ul>
+                            <li>Accepted to Aviate partner school</li>
+                            <li>U.S. citizen or permanent resident</li>
+                            <li>Demonstrate financial need</li>
+                            <li>Commitment to diversity</li>
+                        </ul>
+                        <p><strong>When to Apply:</strong> After college acceptance (March-April)</p>
+                        <p><strong>Selection Rate:</strong> ~5% of applicants</p>
+                        <a href="#" class="apply-link">Official Application →</a>
+                    </div>
+                </div>
+
+                <div class="scholarship-detail-card">
+                    <h3>Women in Aviation International Scholarships</h3>
+                    <div class="scholarship-info">
+                        <p><strong>Amount:</strong> $1,000 - $10,000</p>
+                        <p><strong>Eligibility:</strong></p>
+                        <ul>
+                            <li>Female students pursuing aviation</li>
+                            <li>Must be WAI member ($50/year)</li>
+                            <li>Enrolled in aviation program</li>
+                        </ul>
+                        <p><strong>When to Apply:</strong> October - November annually</p>
+                        <p><strong>Success Tip:</strong> Apply to multiple WAI scholarships in one application!</p>
+                        <a href="#" class="apply-link">WAI Scholarships →</a>
+                    </div>
+                </div>
+
+                <div class="scholarship-detail-card">
+                    <h3>Organization of Black Aerospace Professionals (OBAP)</h3>
+                    <div class="scholarship-info">
+                        <p><strong>Amount:</strong> $5,000 - $10,000</p>
+                        <p><strong>Eligibility:</strong></p>
+                        <ul>
+                            <li>African American/Black students</li>
+                            <li>Enrolled in aviation degree program</li>
+                            <li>Minimum 2.7 GPA</li>
+                        </ul>
+                        <p><strong>When to Apply:</strong> February - May</p>
+                        <p><strong>Note:</strong> Also offers mentorship and networking</p>
+                        <a href="#" class="apply-link">OBAP Programs →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Age Requirements Section -->
+    <section id="age-requirements" class="age-requirements">
+        <div class="container">
+            <h2>Age & Timeline Requirements</h2>
+            <div class="age-grid">
+                <div class="age-card">
+                    <h3>Discovery Flights</h3>
+                    <p><strong>Minimum Age:</strong> No minimum with parent consent</p>
+                    <p>Great for high school exploration</p>
+                </div>
+                <div class="age-card">
+                    <h3>Student Pilot Certificate</h3>
+                    <p><strong>Minimum Age:</strong> 16 years old</p>
+                    <p>Can start training earlier, but can't solo until 16</p>
+                </div>
+                <div class="age-card">
+                    <h3>Private Pilot License</h3>
+                    <p><strong>Minimum Age:</strong> 17 years old</p>
+                    <p>Most start training at 16</p>
+                </div>
+                <div class="age-card">
+                    <h3>Commercial License</h3>
+                    <p><strong>Minimum Age:</strong> 18 years old</p>
+                    <p>Required for paid flying jobs</p>
+                </div>
+                <div class="age-card">
+                    <h3>Airline Transport Pilot</h3>
+                    <p><strong>Minimum Age:</strong> 23 years old</p>
+                    <p>Required for airline captain positions</p>
+                </div>
+                <div class="age-card">
+                    <h3>United Aviate Academy</h3>
+                    <p><strong>Minimum Age:</strong> 18 with high school diploma</p>
+                    <p>Most enter after some college</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faqs" class="faqs">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>When should I start the mentorship program?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ideally, start in spring of your junior year of high school. This gives you 18 months to prepare for college applications, understand the industry, and position yourself for scholarships after acceptance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>Do I need perfect grades to become a pilot?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No! Most programs require a 2.5-3.0 GPA minimum. Strong math and science skills help, but passion, dedication, and good communication skills are equally important.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>How much does flight training really cost?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Total costs range from $80,000-$150,000 for all certificates. However, through college programs with financial aid and scholarships, many students pay much less. Some airline programs offer full financing with guaranteed job placement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>Can I apply for scholarships before being accepted to a program?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most aviation scholarships require program acceptance first. Focus on college applications in fall of senior year, then tackle scholarships after acceptance (March-May). This is why mentorship helps—we guide you through this specific timeline!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as other pages) -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>FlightPath Mentors</h4>
+                    <p>Breaking barriers to aviation careers through mentorship and guidance</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="students.html">Student Portal</a></li>
+                        <li><a href="mentors.html">Mentor Portal</a></li>
+                        <li><a href="resources.html">Scholarship Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <p>Questions? Email us at<br>
+                    info@flightpathmentors.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FlightPath Mentors. A United Aviate Community Partner.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <div class="chat-button" onclick="openChat()">
+        <span>💬 Chat with a Mentor</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

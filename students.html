@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Students - FlightPath Mentors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation (same as homepage) -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">FlightPath Mentors</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="students.html" class="active">For Students</a></li>
+                <li><a href="mentors.html">For Mentors</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="support.html">Support Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Student Hero -->
+    <header class="page-hero student-hero">
+        <div class="container">
+            <h1>Your Aviation Journey Starts Here</h1>
+            <p>Whether you're in high school or college, we'll guide you through every step</p>
+        </div>
+    </header>
+
+    <!-- Pathway Selection -->
+    <section class="pathway-selector">
+        <div class="container">
+            <h2>Choose Your Starting Point</h2>
+            <div class="pathway-tabs">
+                <button class="tab-button active" onclick="showPathway('highschool')">I'm in High School</button>
+                <button class="tab-button" onclick="showPathway('college')">I'm in College</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- High School Pathway -->
+    <section id="highschool-pathway" class="pathway-content active">
+        <div class="container">
+            <div class="pathway-header">
+                <h3>High School to Aviation Pipeline</h3>
+                <p class="important-note">⚠️ Important: You must be 17 to start flight training and 18 for most airline programs. Our timeline accounts for this!</p>
+            </div>
+
+            <div class="timeline-section">
+                <h4>Your 2-Year Journey</h4>
+                
+                <div class="timeline-step">
+                    <div class="step-header" onclick="toggleStep(this)">
+                        <h5>Junior Year - Spring (Ages 16-17)</h5>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="step-content">
+                        <ul>
+                            <li>Get matched with a pilot mentor</li>
+                            <li>Learn about aviation career paths</li>
+                            <li>Research colleges with aviation programs</li>
+                            <li>Start building your aviation resume</li>
+                            <li>Visit local airports and meet professionals</li>
+                        </ul>
+                        <div class="mentor-tip">
+                            💡 Mentor Tip: "Start a flight journal now. Document every aviation experience - it helps with essays later!"
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-step">
+                    <div class="step-header" onclick="toggleStep(this)">
+                        <h5>Summer Before Senior Year</h5>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="step-content">
+                        <ul>
+                            <li>Attend aviation summer programs (if 17+)</li>
+                            <li>Tour United partner universities</li>
+                            <li>Begin college application essays</li>
+                            <li>Study for SAT/ACT if required</li>
+                            <li>Shadow pilots and aviation professionals</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-step">
+                    <div class="step-header" onclick="toggleStep(this)">
+                        <h5>Senior Year - Fall (Age 17-18)</h5>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="step-content">
+                        <ul>
+                            <li>Submit college applications by November</li>
+                            <li>Apply to aviation-specific programs</li>
+                            <li>Complete FAFSA for federal aid</li>
+                            <li>Continue monthly mentor meetings</li>
+                            <li>If 17+: Consider discovery flights</li>
+                        </ul>
+                        <div class="warning-box">
+                            ⏰ Critical: College applications come FIRST. Scholarships come AFTER acceptance!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-step">
+                    <div class="step-header" onclick="toggleStep(this)">
+                        <h5>Senior Year - Winter/Spring</h5>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="step-content">
+                        <ul>
+                            <li>Receive college acceptances</li>
+                            <li>NOW apply for aviation scholarships</li>
+                            <li>Compare financial aid packages</li>
+                            <li>Make final college decision by May 1</li>
+                            <li>If 18: Begin flight training prep</li>
+                        </ul>
+                        <div class="success-story">
+                            "I got into Auburn's aviation program in March, THEN applied for United Aviate scholarship. My mentor helped me understand this timeline!" - Maria, Class of 2024
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- High School Connection Points -->
+        <div class="hs-connections">
+            <h4>How High School Students Connect</h4>
+            <div class="connection-cards">
+                <div class="connect-card">
+                    <h5>Through Your School</h5>
+                    <ul>
+                        <li>STEM/Aviation clubs</li>
+                        <li>Career counselors who partner with us</li>
+                        <li>Junior ROTC programs</li>
+                    </ul>
+                </div>
+                <div class="connect-card">
+                    <h5>Direct Enrollment</h5>
+                    <ul>
+                        <li>Individual students welcome</li>
+                        <li>Virtual mentorship available</li>
+                        <li>No school partnership required</li>
+                    </ul>
+                </div>
+                <div class="connect-card">
+                    <h5>Community Partners</h5>
+                    <ul>
+                        <li>Boys & Girls Clubs</li>
+                        <li>Local aviation museums</li>
+                        <li>Youth aviation organizations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- College Pathway -->
+    <section id="college-pathway" class="pathway-content">
+        <div class="container">
+            <div class="pathway-header">
+                <h3>College Student Fast Track</h3>
+                <p>Already 18+ and ready to pivot to aviation? You have options!</p>
+            </div>
+
+            <div class="college-options">
+                <div class="option-card expandable">
+                    <div class="option-header" onclick="toggleOption(this)">
+                        <h4>Transfer to Aviation Program</h4>
+                        <span class="expand-icon">+</span>
+                    </div>
+                    <div class="option-details">
+                        <p>Transfer to a United partner university with aviation major:</p>
+                        <ul>
+                            <li>Complete 2 years, earn degree + flight training</li>
+                            <li>Financial aid transfers with you</li>
+                            <li>United Aviate guaranteed interview pathway</li>
+                        </ul>
+                        <a href="resources.html#partner-schools" class="learn-more">See Partner Schools →</a>
+                    </div>
+                </div>
+
+                <div class="option-card expandable">
+                    <div class="option-header" onclick="toggleOption(this)">
+                        <h4>Stay Put + Flight School</h4>
+                        <span class="expand-icon">+</span>
+                    </div>
+                                        <div class="option-details">
+                        <p>Keep your current major, add flight training:</p>
+                        <ul>
+                            <li>Complete bachelor's in any field</li>
+                            <li>Train at local flight school part-time</li>
+                            <li>Apply to airline programs after graduation</li>
+                            <li>More flexible but takes longer</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="option-card expandable">
+                    <div class="option-header" onclick="toggleOption(this)">
+                        <h4>Accelerated Flight Programs</h4>
+                        <span class="expand-icon">+</span>
+                    </div>
+                    <div class="option-details">
+                        <p>Fast-track programs for degree holders:</p>
+                        <ul>
+                            <li>United Aviate Academy (12 months)</li>
+                            <li>ATP Flight School (9 months)</li>
+                            <li>Requires being 18+ with high school diploma</li>
+                            <li>$80k-100k investment</li>
+                        </ul>
+                        <div class="warning-box">
+                            💰 Apply for scholarships AFTER program acceptance!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Section -->
+    <section class="apply-section">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <div class="apply-form">
+                <h3>Request a Mentor Match</h3>
+                <form>
+                    <div class="form-group">
+                        <label>I am a:</label>
+                        <select required>
+                            <option value="">Select...</option>
+                            <option>High School Junior</option>
+                            <option>High School Senior</option>
+                            <option>College Student</option>
+                            <option>Recent Graduate</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>My School:</label>
+                        <input type="text" placeholder="Your current school" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" placeholder="you@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone (optional):</label>
+                        <input type="tel" placeholder="(555) 123-4567">
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Language:</label>
+                        <select>
+                            <option>English</option>
+                            <option>Spanish / Español</option>
+                            <option>Mandarin / 中文</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Request Mentor Match</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as homepage) -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>FlightPath Mentors</h4>
+                    <p>Breaking barriers to aviation careers through mentorship and guidance</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="students.html">Student Portal</a></li>
+                        <li><a href="mentors.html">Mentor Portal</a></li>
+                        <li><a href="resources.html">Scholarship Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <p>Questions? Email us at<br>
+                    info@flightpathmentors.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FlightPath Mentors. A United Aviate Community Partner.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <div class="chat-button" onclick="openChat()">
+        <span>💬 Chat with a Mentor</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
